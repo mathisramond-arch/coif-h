@@ -1,0 +1,17 @@
+{
+  "name": "Canonne-toi",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "CanonConfig": { "$path": "src/shared/CanonConfig.lua" }
+    },
+    "ServerScriptService": {
+      "GameServer": { "$path": "src/server/GameServer.server.lua" }
+    },
+    "StarterPlayer": {
+      "StarterPlayerScripts": {
+        "GameClient": { "$path": "src/client/GameClient.client.lua" }
+      }
+    }
+  }
+}
